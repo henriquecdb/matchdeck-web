@@ -4174,8 +4174,8 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-02T06:58:03.565Z",
-      "lastAttemptAt": "2026-12-02T06:58:03.565Z",
+      "fetchedAt": "2026-12-03T11:39:28.640Z",
+      "lastAttemptAt": "2026-12-03T11:39:28.640Z",
       "fetchError": null
     },
     "aoe4": {
@@ -4193,178 +4193,178 @@
           "rows": [
             {
               "id": "vikings",
-              "games": 140804,
-              "wins": 80749,
-              "losses": 60055,
-              "winRate": 57.34851282634016
+              "games": 141520,
+              "wins": 81158,
+              "losses": 60362,
+              "winRate": 57.347371396269075
             },
             {
               "id": "jin_dynasty",
-              "games": 20765,
-              "wins": 11399,
-              "losses": 9366,
-              "winRate": 54.8952564411269
+              "games": 20910,
+              "wins": 11479,
+              "losses": 9431,
+              "winRate": 54.89717838354854
             },
             {
               "id": "zhu_xis_legacy",
-              "games": 22332,
-              "wins": 11430,
-              "losses": 10902,
-              "winRate": 51.18216012896292
+              "games": 22499,
+              "wins": 11526,
+              "losses": 10973,
+              "winRate": 51.22894350860038
             },
             {
               "id": "knights_templar",
-              "games": 53462,
-              "wins": 27331,
-              "losses": 26131,
-              "winRate": 51.12229246941753
+              "games": 53850,
+              "wins": 27553,
+              "losses": 26297,
+              "winRate": 51.16620241411328
             },
             {
               "id": "macedonian_dynasty",
-              "games": 16192,
-              "wins": 8254,
-              "losses": 7938,
-              "winRate": 50.97579051383399
+              "games": 16325,
+              "wins": 8317,
+              "losses": 8008,
+              "winRate": 50.946401225114855
             },
             {
               "id": "house_of_lancaster",
-              "games": 19350,
-              "wins": 9815,
-              "losses": 9535,
-              "winRate": 50.723514211886304
+              "games": 19588,
+              "wins": 9943,
+              "losses": 9645,
+              "winRate": 50.76066979783541
             },
             {
               "id": "order_of_the_dragon",
-              "games": 28424,
-              "wins": 14390,
-              "losses": 14034,
-              "winRate": 50.626231353785535
+              "games": 28593,
+              "wins": 14476,
+              "losses": 14117,
+              "winRate": 50.62777602909803
             },
             {
               "id": "golden_horde",
-              "games": 12521,
-              "wins": 6327,
-              "losses": 6194,
-              "winRate": 50.531107738998486
+              "games": 12622,
+              "wins": 6376,
+              "losses": 6246,
+              "winRate": 50.51497385517351
             },
             {
               "id": "french",
-              "games": 72995,
-              "wins": 36110,
-              "losses": 36885,
-              "winRate": 49.46914172203576
+              "games": 73569,
+              "wins": 36379,
+              "losses": 37190,
+              "winRate": 49.448816757058
             },
             {
               "id": "mongols",
-              "games": 27472,
-              "wins": 13582,
-              "losses": 13890,
-              "winRate": 49.43942923704135
+              "games": 27641,
+              "wins": 13660,
+              "losses": 13981,
+              "winRate": 49.419340834267935
             },
             {
               "id": "japanese",
-              "games": 27519,
-              "wins": 13551,
-              "losses": 13968,
-              "winRate": 49.242341654856645
-            },
-            {
-              "id": "holy_roman_empire",
-              "games": 37036,
-              "wins": 18006,
-              "losses": 19030,
-              "winRate": 48.61756129171617
+              "games": 27724,
+              "wins": 13662,
+              "losses": 14062,
+              "winRate": 49.278603376136196
             },
             {
               "id": "tughlaq_dynasty",
-              "games": 8287,
-              "wins": 4027,
-              "losses": 4260,
-              "winRate": 48.59418366115603
+              "games": 8356,
+              "wins": 4064,
+              "losses": 4292,
+              "winRate": 48.635710866443276
+            },
+            {
+              "id": "holy_roman_empire",
+              "games": 37307,
+              "wins": 18141,
+              "losses": 19166,
+              "winRate": 48.62626316777013
             },
             {
               "id": "jeanne_darc",
-              "games": 9366,
-              "wins": 4522,
-              "losses": 4844,
-              "winRate": 48.28101644245142
+              "games": 9436,
+              "wins": 4554,
+              "losses": 4882,
+              "winRate": 48.26197541331072
             },
             {
               "id": "ayyubids",
-              "games": 8680,
-              "wins": 4159,
-              "losses": 4521,
-              "winRate": 47.914746543778804
+              "games": 8759,
+              "wins": 4198,
+              "losses": 4561,
+              "winRate": 47.927845644479966
             },
             {
               "id": "rus",
-              "games": 27245,
-              "wins": 13023,
-              "losses": 14222,
-              "winRate": 47.799596256193794
+              "games": 27426,
+              "wins": 13117,
+              "losses": 14309,
+              "winRate": 47.82687960329614
             },
             {
               "id": "scots",
-              "games": 81727,
-              "wins": 38722,
-              "losses": 43005,
-              "winRate": 47.379690922216646
+              "games": 82104,
+              "wins": 38903,
+              "losses": 43201,
+              "winRate": 47.382587937250314
             },
             {
               "id": "delhi_sultanate",
-              "games": 11189,
-              "wins": 5296,
-              "losses": 5893,
-              "winRate": 47.332201269103585
+              "games": 11269,
+              "wins": 5330,
+              "losses": 5939,
+              "winRate": 47.29789688526045
             },
             {
               "id": "english",
-              "games": 89385,
-              "wins": 41718,
-              "losses": 47667,
-              "winRate": 46.672260446383625
+              "games": 89963,
+              "wins": 41983,
+              "losses": 47980,
+              "winRate": 46.66696308482376
             },
             {
               "id": "sengoku_daimyo",
-              "games": 6141,
-              "wins": 2821,
-              "losses": 3320,
-              "winRate": 45.93714378765673
+              "games": 6187,
+              "wins": 2846,
+              "losses": 3341,
+              "winRate": 45.99967674155487
             },
             {
               "id": "abbasid_dynasty",
-              "games": 13595,
-              "wins": 6218,
-              "losses": 7377,
-              "winRate": 45.73740345715336
+              "games": 13677,
+              "wins": 6248,
+              "losses": 7429,
+              "winRate": 45.68253271916356
             },
             {
               "id": "malians",
-              "games": 14516,
-              "wins": 6559,
-              "losses": 7957,
-              "winRate": 45.18462386332323
+              "games": 14659,
+              "wins": 6626,
+              "losses": 8033,
+              "winRate": 45.200900470700596
             },
             {
               "id": "chinese",
-              "games": 24800,
-              "wins": 11185,
-              "losses": 13615,
-              "winRate": 45.100806451612904
+              "games": 24956,
+              "wins": 11238,
+              "losses": 13718,
+              "winRate": 45.03125500881551
             },
             {
               "id": "byzantines",
-              "games": 15988,
-              "wins": 7050,
-              "losses": 8938,
-              "winRate": 44.09557167875907
+              "games": 16146,
+              "wins": 7124,
+              "losses": 9022,
+              "winRate": 44.12238325281803
             },
             {
               "id": "ottomans",
-              "games": 20511,
-              "wins": 8905,
-              "losses": 11606,
-              "winRate": 43.41572814587295
+              "games": 20664,
+              "wins": 8972,
+              "losses": 11692,
+              "winRate": 43.418505613627566
             }
           ]
         },
@@ -4374,45 +4374,45 @@
           "rows": [
             {
               "id": "vikings",
-              "games": 7738,
-              "wins": 4846,
-              "losses": 2892,
-              "winRate": 62.62600155078832
+              "games": 7746,
+              "wins": 4849,
+              "losses": 2897,
+              "winRate": 62.6000516395559
             },
             {
               "id": "knights_templar",
-              "games": 4594,
-              "wins": 2615,
-              "losses": 1979,
-              "winRate": 56.92207226817588
+              "games": 4602,
+              "wins": 2620,
+              "losses": 1982,
+              "winRate": 56.931768796175575
             },
             {
               "id": "order_of_the_dragon",
-              "games": 2381,
-              "wins": 1333,
-              "losses": 1048,
-              "winRate": 55.984880302393954
+              "games": 2387,
+              "wins": 1336,
+              "losses": 1051,
+              "winRate": 55.9698366149979
             },
             {
               "id": "golden_horde",
-              "games": 1163,
-              "wins": 608,
+              "games": 1164,
+              "wins": 609,
               "losses": 555,
-              "winRate": 52.27858985382631
+              "winRate": 52.31958762886598
             },
             {
               "id": "japanese",
-              "games": 2236,
-              "wins": 1156,
+              "games": 2237,
+              "wins": 1157,
               "losses": 1080,
-              "winRate": 51.6994633273703
+              "winRate": 51.72105498435405
             },
             {
               "id": "macedonian_dynasty",
-              "games": 1198,
-              "wins": 603,
+              "games": 1200,
+              "wins": 605,
               "losses": 595,
-              "winRate": 50.3338898163606
+              "winRate": 50.416666666666664
             },
             {
               "id": "holy_roman_empire",
@@ -4423,59 +4423,59 @@
             },
             {
               "id": "sengoku_daimyo",
-              "games": 474,
-              "wins": 237,
-              "losses": 237,
+              "games": 476,
+              "wins": 238,
+              "losses": 238,
               "winRate": 50
             },
             {
               "id": "jeanne_darc",
-              "games": 1012,
-              "wins": 504,
+              "games": 1013,
+              "wins": 505,
               "losses": 508,
-              "winRate": 49.80237154150198
+              "winRate": 49.85192497532083
             },
             {
               "id": "house_of_lancaster",
-              "games": 1529,
-              "wins": 755,
-              "losses": 774,
-              "winRate": 49.378678875081754
+              "games": 1533,
+              "wins": 756,
+              "losses": 777,
+              "winRate": 49.31506849315068
             },
             {
               "id": "zhu_xis_legacy",
-              "games": 1572,
-              "wins": 773,
-              "losses": 799,
-              "winRate": 49.17302798982188
+              "games": 1574,
+              "wins": 774,
+              "losses": 800,
+              "winRate": 49.174078780177894
             },
             {
               "id": "french",
-              "games": 9543,
-              "wins": 4668,
-              "losses": 4875,
-              "winRate": 48.91543539767369
-            },
-            {
-              "id": "mongols",
-              "games": 3419,
-              "wins": 1662,
-              "losses": 1757,
-              "winRate": 48.61070488446914
+              "games": 9557,
+              "wins": 4676,
+              "losses": 4881,
+              "winRate": 48.92748770534686
             },
             {
               "id": "rus",
-              "games": 2600,
-              "wins": 1263,
-              "losses": 1337,
-              "winRate": 48.57692307692308
+              "games": 2603,
+              "wins": 1264,
+              "losses": 1339,
+              "winRate": 48.55935459085671
+            },
+            {
+              "id": "mongols",
+              "games": 3423,
+              "wins": 1662,
+              "losses": 1761,
+              "winRate": 48.55390008764242
             },
             {
               "id": "jin_dynasty",
-              "games": 580,
+              "games": 582,
               "wins": 280,
-              "losses": 300,
-              "winRate": 48.275862068965516
+              "losses": 302,
+              "winRate": 48.10996563573883
             },
             {
               "id": "tughlaq_dynasty",
@@ -4486,24 +4486,24 @@
             },
             {
               "id": "english",
-              "games": 15396,
-              "wins": 7257,
-              "losses": 8139,
-              "winRate": 47.13561964146532
+              "games": 15411,
+              "wins": 7264,
+              "losses": 8147,
+              "winRate": 47.13516319512037
             },
             {
               "id": "ottomans",
-              "games": 4800,
-              "wins": 2234,
-              "losses": 2566,
-              "winRate": 46.541666666666664
+              "games": 4803,
+              "wins": 2236,
+              "losses": 2567,
+              "winRate": 46.5542369352488
             },
             {
               "id": "scots",
-              "games": 3500,
-              "wins": 1628,
-              "losses": 1872,
-              "winRate": 46.51428571428571
+              "games": 3506,
+              "wins": 1630,
+              "losses": 1876,
+              "winRate": 46.49172846548773
             },
             {
               "id": "ayyubids",
@@ -4514,10 +4514,10 @@
             },
             {
               "id": "delhi_sultanate",
-              "games": 1467,
-              "wins": 666,
-              "losses": 801,
-              "winRate": 45.39877300613497
+              "games": 1470,
+              "wins": 668,
+              "losses": 802,
+              "winRate": 45.4421768707483
             },
             {
               "id": "byzantines",
@@ -4528,24 +4528,24 @@
             },
             {
               "id": "chinese",
-              "games": 3485,
-              "wins": 1523,
-              "losses": 1962,
-              "winRate": 43.70157819225251
-            },
-            {
-              "id": "abbasid_dynasty",
-              "games": 1398,
-              "wins": 607,
-              "losses": 791,
-              "winRate": 43.419170243204576
+              "games": 3487,
+              "wins": 1524,
+              "losses": 1963,
+              "winRate": 43.705190708345285
             },
             {
               "id": "malians",
-              "games": 1201,
-              "wins": 519,
+              "games": 1205,
+              "wins": 523,
               "losses": 682,
-              "winRate": 43.21398834304746
+              "winRate": 43.40248962655602
+            },
+            {
+              "id": "abbasid_dynasty",
+              "games": 1399,
+              "wins": 607,
+              "losses": 792,
+              "winRate": 43.388134381701214
             }
           ]
         },
@@ -4555,143 +4555,143 @@
           "rows": [
             {
               "id": "vikings",
-              "games": 13697,
-              "wins": 8353,
-              "losses": 5344,
-              "winRate": 60.98415711469665
+              "games": 13727,
+              "wins": 8374,
+              "losses": 5353,
+              "winRate": 61.003861003861005
             },
             {
               "id": "macedonian_dynasty",
-              "games": 1946,
-              "wins": 1087,
-              "losses": 859,
-              "winRate": 55.85817060637204
+              "games": 1954,
+              "wins": 1092,
+              "losses": 862,
+              "winRate": 55.885363357215965
             },
             {
               "id": "jin_dynasty",
-              "games": 1279,
-              "wins": 687,
-              "losses": 592,
-              "winRate": 53.713838936669276
+              "games": 1281,
+              "wins": 688,
+              "losses": 593,
+              "winRate": 53.7080405932865
             },
             {
               "id": "knights_templar",
-              "games": 8083,
-              "wins": 4327,
-              "losses": 3756,
-              "winRate": 53.53210441667698
+              "games": 8100,
+              "wins": 4338,
+              "losses": 3762,
+              "winRate": 53.55555555555556
             },
             {
               "id": "golden_horde",
-              "games": 1647,
+              "games": 1648,
               "wins": 870,
-              "losses": 777,
-              "winRate": 52.82331511839708
+              "losses": 778,
+              "winRate": 52.79126213592233
             },
             {
               "id": "japanese",
-              "games": 4159,
-              "wins": 2173,
-              "losses": 1986,
-              "winRate": 52.24813657129118
+              "games": 4165,
+              "wins": 2178,
+              "losses": 1987,
+              "winRate": 52.292917166866744
             },
             {
               "id": "zhu_xis_legacy",
-              "games": 2924,
-              "wins": 1524,
-              "losses": 1400,
-              "winRate": 52.120383036935706
+              "games": 2932,
+              "wins": 1527,
+              "losses": 1405,
+              "winRate": 52.08049113233288
             },
             {
               "id": "order_of_the_dragon",
-              "games": 4251,
-              "wins": 2163,
+              "games": 4252,
+              "wins": 2164,
               "losses": 2088,
-              "winRate": 50.882145377558224
+              "winRate": 50.89369708372531
             },
             {
               "id": "jeanne_darc",
-              "games": 1832,
-              "wins": 924,
-              "losses": 908,
-              "winRate": 50.43668122270742
+              "games": 1842,
+              "wins": 930,
+              "losses": 912,
+              "winRate": 50.4885993485342
             },
             {
               "id": "ayyubids",
-              "games": 843,
-              "wins": 420,
+              "games": 844,
+              "wins": 421,
               "losses": 423,
-              "winRate": 49.8220640569395
+              "winRate": 49.88151658767772
             },
             {
               "id": "house_of_lancaster",
-              "games": 2214,
-              "wins": 1079,
-              "losses": 1135,
-              "winRate": 48.7353206865402
+              "games": 2230,
+              "wins": 1086,
+              "losses": 1144,
+              "winRate": 48.699551569506724
             },
             {
               "id": "french",
-              "games": 11972,
-              "wins": 5776,
-              "losses": 6196,
-              "winRate": 48.245907116605416
-            },
-            {
-              "id": "holy_roman_empire",
-              "games": 5283,
-              "wins": 2538,
-              "losses": 2745,
-              "winRate": 48.040885860306645
+              "games": 11994,
+              "wins": 5788,
+              "losses": 6206,
+              "winRate": 48.25746206436552
             },
             {
               "id": "mongols",
-              "games": 3974,
-              "wins": 1908,
-              "losses": 2066,
-              "winRate": 48.01207851031706
+              "games": 3983,
+              "wins": 1912,
+              "losses": 2071,
+              "winRate": 48.004017072558376
+            },
+            {
+              "id": "holy_roman_empire",
+              "games": 5303,
+              "wins": 2542,
+              "losses": 2761,
+              "winRate": 47.93513105789176
             },
             {
               "id": "delhi_sultanate",
-              "games": 1423,
-              "wins": 676,
-              "losses": 747,
-              "winRate": 47.50527055516515
+              "games": 1427,
+              "wins": 677,
+              "losses": 750,
+              "winRate": 47.44218640504555
             },
             {
               "id": "abbasid_dynasty",
-              "games": 1793,
-              "wins": 848,
-              "losses": 945,
-              "winRate": 47.295036252091464
+              "games": 1796,
+              "wins": 849,
+              "losses": 947,
+              "winRate": 47.271714922049
             },
             {
               "id": "rus",
-              "games": 3987,
+              "games": 3990,
               "wins": 1884,
-              "losses": 2103,
-              "winRate": 47.253574115876596
+              "losses": 2106,
+              "winRate": 47.21804511278196
             },
             {
               "id": "tughlaq_dynasty",
-              "games": 974,
+              "games": 975,
               "wins": 459,
-              "losses": 515,
-              "winRate": 47.125256673511295
+              "losses": 516,
+              "winRate": 47.07692307692308
             },
             {
               "id": "scots",
-              "games": 6680,
-              "wins": 3102,
-              "losses": 3578,
-              "winRate": 46.43712574850299
+              "games": 6691,
+              "wins": 3109,
+              "losses": 3582,
+              "winRate": 46.46540128530862
             },
             {
               "id": "english",
-              "games": 17078,
-              "wins": 7894,
-              "losses": 9184,
-              "winRate": 46.22321114884647
+              "games": 17102,
+              "wins": 7905,
+              "losses": 9197,
+              "winRate": 46.22266401590457
             },
             {
               "id": "sengoku_daimyo",
@@ -4702,31 +4702,31 @@
             },
             {
               "id": "malians",
-              "games": 1734,
-              "wins": 782,
-              "losses": 952,
-              "winRate": 45.09803921568628
+              "games": 1737,
+              "wins": 783,
+              "losses": 954,
+              "winRate": 45.07772020725388
             },
             {
               "id": "ottomans",
-              "games": 3957,
-              "wins": 1770,
-              "losses": 2187,
-              "winRate": 44.730856709628505
+              "games": 3964,
+              "wins": 1771,
+              "losses": 2193,
+              "winRate": 44.677093844601416
             },
             {
               "id": "chinese",
-              "games": 3658,
-              "wins": 1598,
-              "losses": 2060,
-              "winRate": 43.685073810825585
+              "games": 3662,
+              "wins": 1601,
+              "losses": 2061,
+              "winRate": 43.719279082468596
             },
             {
               "id": "byzantines",
-              "games": 1748,
-              "wins": 754,
-              "losses": 994,
-              "winRate": 43.1350114416476
+              "games": 1753,
+              "wins": 756,
+              "losses": 997,
+              "winRate": 43.12606959498003
             }
           ]
         },
@@ -4736,66 +4736,66 @@
           "rows": [
             {
               "id": "vikings",
-              "games": 50878,
-              "wins": 29649,
-              "losses": 21229,
-              "winRate": 58.274696332403
+              "games": 50913,
+              "wins": 29667,
+              "losses": 21246,
+              "winRate": 58.26998998291203
             },
             {
               "id": "jin_dynasty",
-              "games": 6165,
-              "wins": 3511,
-              "losses": 2654,
-              "winRate": 56.95052716950527
+              "games": 6167,
+              "wins": 3512,
+              "losses": 2655,
+              "winRate": 56.94827306632074
             },
             {
               "id": "macedonian_dynasty",
-              "games": 6342,
-              "wins": 3341,
-              "losses": 3001,
-              "winRate": 52.68054241564175
+              "games": 6349,
+              "wins": 3344,
+              "losses": 3005,
+              "winRate": 52.669711765632385
             },
             {
               "id": "zhu_xis_legacy",
-              "games": 8992,
-              "wins": 4659,
-              "losses": 4333,
-              "winRate": 51.812722419928825
+              "games": 9003,
+              "wins": 4664,
+              "losses": 4339,
+              "winRate": 51.804953904254134
             },
             {
               "id": "order_of_the_dragon",
-              "games": 11727,
-              "wins": 6006,
-              "losses": 5721,
-              "winRate": 51.21514453824508
+              "games": 11743,
+              "wins": 6016,
+              "losses": 5727,
+              "winRate": 51.2305203099719
             },
             {
               "id": "golden_horde",
-              "games": 4916,
-              "wins": 2517,
-              "losses": 2399,
-              "winRate": 51.20016273393002
+              "games": 4920,
+              "wins": 2519,
+              "losses": 2401,
+              "winRate": 51.199186991869915
             },
             {
               "id": "knights_templar",
-              "games": 24352,
-              "wins": 12334,
-              "losses": 12018,
-              "winRate": 50.6488173455979
+              "games": 24362,
+              "wins": 12340,
+              "losses": 12022,
+              "winRate": 50.6526557753879
             },
             {
               "id": "house_of_lancaster",
-              "games": 6816,
-              "wins": 3423,
-              "losses": 3393,
-              "winRate": 50.22007042253521
+              "games": 6832,
+              "wins": 3429,
+              "losses": 3403,
+              "winRate": 50.190281030444964
             },
             {
               "id": "french",
-              "games": 28643,
-              "wins": 14262,
-              "losses": 14381,
-              "winRate": 49.792270362741334
+              "games": 28685,
+              "wins": 14275,
+              "losses": 14410,
+              "winRate": 49.76468537563186
             },
             {
               "id": "tughlaq_dynasty",
@@ -4806,108 +4806,108 @@
             },
             {
               "id": "japanese",
-              "games": 12251,
-              "wins": 5964,
-              "losses": 6287,
-              "winRate": 48.681740266100725
+              "games": 12258,
+              "wins": 5970,
+              "losses": 6288,
+              "winRate": 48.702887909936365
             },
             {
               "id": "mongols",
-              "games": 10288,
-              "wins": 4982,
-              "losses": 5306,
-              "winRate": 48.425349922239505
+              "games": 10297,
+              "wins": 4989,
+              "losses": 5308,
+              "winRate": 48.45100514713023
             },
             {
               "id": "ayyubids",
-              "games": 3456,
-              "wins": 1669,
-              "losses": 1787,
-              "winRate": 48.292824074074076
+              "games": 3467,
+              "wins": 1673,
+              "losses": 1794,
+              "winRate": 48.25497548312662
             },
             {
               "id": "holy_roman_empire",
-              "games": 13175,
-              "wins": 6337,
-              "losses": 6838,
-              "winRate": 48.09867172675522
+              "games": 13186,
+              "wins": 6345,
+              "losses": 6841,
+              "winRate": 48.119217351736694
             },
             {
               "id": "rus",
-              "games": 10544,
-              "wins": 5058,
-              "losses": 5486,
-              "winRate": 47.97040971168437
+              "games": 10551,
+              "wins": 5064,
+              "losses": 5487,
+              "winRate": 47.99545066818311
             },
             {
               "id": "delhi_sultanate",
-              "games": 4461,
-              "wins": 2132,
-              "losses": 2329,
-              "winRate": 47.79197489352163
-            },
-            {
-              "id": "scots",
-              "games": 28358,
-              "wins": 13488,
-              "losses": 14870,
-              "winRate": 47.56329783482615
+              "games": 4467,
+              "wins": 2134,
+              "losses": 2333,
+              "winRate": 47.77255428699351
             },
             {
               "id": "jeanne_darc",
-              "games": 3042,
-              "wins": 1446,
+              "games": 3046,
+              "wins": 1450,
               "losses": 1596,
-              "winRate": 47.53451676528599
+              "winRate": 47.60341431385424
+            },
+            {
+              "id": "scots",
+              "games": 28385,
+              "wins": 13502,
+              "losses": 14883,
+              "winRate": 47.56737713581117
             },
             {
               "id": "malians",
-              "games": 5276,
-              "wins": 2408,
-              "losses": 2868,
-              "winRate": 45.640636846095525
+              "games": 5286,
+              "wins": 2413,
+              "losses": 2873,
+              "winRate": 45.64888384411653
             },
             {
               "id": "byzantines",
-              "games": 6331,
-              "wins": 2881,
-              "losses": 3450,
-              "winRate": 45.506239140736064
+              "games": 6337,
+              "wins": 2882,
+              "losses": 3455,
+              "winRate": 45.47893324917153
             },
             {
               "id": "english",
-              "games": 35406,
-              "wins": 16095,
-              "losses": 19311,
-              "winRate": 45.458396881884426
+              "games": 35421,
+              "wins": 16101,
+              "losses": 19320,
+              "winRate": 45.456085373083766
             },
             {
               "id": "sengoku_daimyo",
-              "games": 2447,
-              "wins": 1111,
+              "games": 2448,
+              "wins": 1112,
               "losses": 1336,
-              "winRate": 45.40253371475276
+              "winRate": 45.42483660130719
             },
             {
               "id": "abbasid_dynasty",
-              "games": 5215,
-              "wins": 2341,
+              "games": 5217,
+              "wins": 2343,
               "losses": 2874,
-              "winRate": 44.88974113135187
+              "winRate": 44.910868315123636
             },
             {
               "id": "chinese",
-              "games": 8704,
-              "wins": 3881,
-              "losses": 4823,
-              "winRate": 44.588694852941174
+              "games": 8707,
+              "wins": 3882,
+              "losses": 4825,
+              "winRate": 44.58481681405765
             },
             {
               "id": "ottomans",
-              "games": 7169,
-              "wins": 2992,
-              "losses": 4177,
-              "winRate": 41.73524898870135
+              "games": 7171,
+              "wins": 2993,
+              "losses": 4178,
+              "winRate": 41.73755403709385
             }
           ]
         },
@@ -4917,73 +4917,73 @@
           "rows": [
             {
               "id": "vikings",
-              "games": 36019,
-              "wins": 20141,
-              "losses": 15878,
-              "winRate": 55.91771009744857
+              "games": 36036,
+              "wins": 20151,
+              "losses": 15885,
+              "winRate": 55.91908091908092
             },
             {
               "id": "jin_dynasty",
-              "games": 5544,
-              "wins": 3080,
-              "losses": 2464,
-              "winRate": 55.55555555555556
+              "games": 5552,
+              "wins": 3085,
+              "losses": 2467,
+              "winRate": 55.565561959654175
             },
             {
               "id": "house_of_lancaster",
-              "games": 4598,
-              "wins": 2399,
-              "losses": 2199,
-              "winRate": 52.17485863418878
+              "games": 4601,
+              "wins": 2401,
+              "losses": 2200,
+              "winRate": 52.184307759182786
             },
             {
               "id": "golden_horde",
-              "games": 2761,
-              "wins": 1388,
-              "losses": 1373,
-              "winRate": 50.27164070988772
+              "games": 2765,
+              "wins": 1390,
+              "losses": 1375,
+              "winRate": 50.27124773960217
             },
             {
               "id": "mongols",
-              "games": 4809,
+              "games": 4810,
               "wins": 2409,
-              "losses": 2400,
-              "winRate": 50.09357454772302
+              "losses": 2401,
+              "winRate": 50.08316008316008
             },
             {
               "id": "order_of_the_dragon",
-              "games": 6131,
-              "wins": 3062,
-              "losses": 3069,
-              "winRate": 49.942913064752894
+              "games": 6135,
+              "wins": 3063,
+              "losses": 3072,
+              "winRate": 49.92665036674816
             },
             {
               "id": "french",
-              "games": 13099,
-              "wins": 6524,
-              "losses": 6575,
-              "winRate": 49.80532865104207
+              "games": 13106,
+              "wins": 6527,
+              "losses": 6579,
+              "winRate": 49.801617579734476
             },
             {
               "id": "zhu_xis_legacy",
-              "games": 5441,
-              "wins": 2684,
-              "losses": 2757,
-              "winRate": 49.32916743245727
+              "games": 5443,
+              "wins": 2685,
+              "losses": 2758,
+              "winRate": 49.32941392614367
             },
             {
               "id": "holy_roman_empire",
-              "games": 6690,
-              "wins": 3281,
+              "games": 6691,
+              "wins": 3282,
               "losses": 3409,
-              "winRate": 49.04334828101644
+              "winRate": 49.050963981467646
             },
             {
               "id": "knights_templar",
-              "games": 10083,
-              "wins": 4925,
-              "losses": 5158,
-              "winRate": 48.84458990379847
+              "games": 10088,
+              "wins": 4927,
+              "losses": 5161,
+              "winRate": 48.84020618556701
             },
             {
               "id": "abbasid_dynasty",
@@ -4994,73 +4994,73 @@
             },
             {
               "id": "english",
-              "games": 12658,
-              "wins": 6147,
-              "losses": 6511,
-              "winRate": 48.56217411913414
+              "games": 12666,
+              "wins": 6151,
+              "losses": 6515,
+              "winRate": 48.563082267487765
             },
             {
               "id": "macedonian_dynasty",
-              "games": 3716,
+              "games": 3717,
               "wins": 1796,
-              "losses": 1920,
-              "winRate": 48.33153928955866
+              "losses": 1921,
+              "winRate": 48.31853645412968
             },
             {
               "id": "jeanne_darc",
-              "games": 2133,
+              "games": 2134,
               "wins": 1021,
-              "losses": 1112,
-              "winRate": 47.86685419596812
+              "losses": 1113,
+              "winRate": 47.84442361761949
             },
             {
               "id": "tughlaq_dynasty",
-              "games": 1901,
-              "wins": 908,
-              "losses": 993,
-              "winRate": 47.7643345607575
+              "games": 1903,
+              "wins": 909,
+              "losses": 994,
+              "winRate": 47.766684182869156
             },
             {
               "id": "delhi_sultanate",
-              "games": 2419,
-              "wins": 1148,
-              "losses": 1271,
-              "winRate": 47.45762711864407
+              "games": 2421,
+              "wins": 1149,
+              "losses": 1272,
+              "winRate": 47.459727385377946
             },
             {
               "id": "scots",
-              "games": 22348,
+              "games": 22354,
               "wins": 10571,
-              "losses": 11777,
-              "winRate": 47.30177197064614
+              "losses": 11783,
+              "winRate": 47.28907578062092
             },
             {
               "id": "rus",
-              "games": 5715,
-              "wins": 2699,
-              "losses": 3016,
-              "winRate": 47.22659667541557
+              "games": 5722,
+              "wins": 2704,
+              "losses": 3018,
+              "winRate": 47.25620412443202
             },
             {
               "id": "japanese",
-              "games": 5460,
-              "wins": 2576,
-              "losses": 2884,
-              "winRate": 47.17948717948718
+              "games": 5465,
+              "wins": 2579,
+              "losses": 2886,
+              "winRate": 47.191216834400734
             },
             {
               "id": "ayyubids",
-              "games": 2164,
-              "wins": 1020,
-              "losses": 1144,
-              "winRate": 47.134935304990755
+              "games": 2167,
+              "wins": 1022,
+              "losses": 1145,
+              "winRate": 47.161975080756804
             },
             {
               "id": "chinese",
-              "games": 5104,
-              "wins": 2343,
-              "losses": 2761,
-              "winRate": 45.9051724137931
+              "games": 5109,
+              "wins": 2345,
+              "losses": 2764,
+              "winRate": 45.8993932276375
             },
             {
               "id": "sengoku_daimyo",
@@ -5071,10 +5071,10 @@
             },
             {
               "id": "malians",
-              "games": 3339,
-              "wins": 1475,
-              "losses": 1864,
-              "winRate": 44.1749026654687
+              "games": 3345,
+              "wins": 1478,
+              "losses": 1867,
+              "winRate": 44.18535127055306
             },
             {
               "id": "ottomans",
@@ -5085,10 +5085,10 @@
             },
             {
               "id": "byzantines",
-              "games": 3819,
-              "wins": 1655,
+              "games": 3821,
+              "wins": 1657,
               "losses": 2164,
-              "winRate": 43.33595181984813
+              "winRate": 43.36561109657158
             }
           ]
         },
@@ -5098,10 +5098,10 @@
           "rows": [
             {
               "id": "vikings",
-              "games": 18917,
-              "wins": 10469,
+              "games": 18918,
+              "wins": 10470,
               "losses": 8448,
-              "winRate": 55.34175609240366
+              "winRate": 55.34411671424041
             },
             {
               "id": "jin_dynasty",
@@ -5133,17 +5133,17 @@
             },
             {
               "id": "sengoku_daimyo",
-              "games": 643,
-              "wins": 326,
+              "games": 644,
+              "wins": 327,
               "losses": 317,
-              "winRate": 50.69984447900467
+              "winRate": 50.77639751552795
             },
             {
               "id": "holy_roman_empire",
-              "games": 3878,
-              "wins": 1925,
+              "games": 3879,
+              "wins": 1926,
               "losses": 1953,
-              "winRate": 49.63898916967509
+              "winRate": 49.65197215777262
             },
             {
               "id": "english",
@@ -5203,10 +5203,10 @@
             },
             {
               "id": "malians",
-              "games": 1584,
+              "games": 1585,
               "wins": 757,
-              "losses": 827,
-              "winRate": 47.79040404040404
+              "losses": 828,
+              "winRate": 47.7602523659306
             },
             {
               "id": "delhi_sultanate",
@@ -5231,10 +5231,10 @@
             },
             {
               "id": "golden_horde",
-              "games": 1183,
+              "games": 1184,
               "wins": 554,
-              "losses": 629,
-              "winRate": 46.83009298393914
+              "losses": 630,
+              "winRate": 46.79054054054054
             },
             {
               "id": "scots",
@@ -5245,10 +5245,10 @@
             },
             {
               "id": "chinese",
-              "games": 2054,
+              "games": 2055,
               "wins": 950,
-              "losses": 1104,
-              "winRate": 46.25121713729309
+              "losses": 1105,
+              "winRate": 46.228710462287104
             },
             {
               "id": "abbasid_dynasty",
@@ -5286,10 +5286,10 @@
             },
             {
               "id": "zhu_xis_legacy",
-              "games": 1443,
-              "wins": 779,
+              "games": 1444,
+              "wins": 780,
               "losses": 664,
-              "winRate": 53.984753984753986
+              "winRate": 54.016620498614955
             },
             {
               "id": "french",
@@ -5300,10 +5300,10 @@
             },
             {
               "id": "vikings",
-              "games": 12028,
-              "wins": 6325,
-              "losses": 5703,
-              "winRate": 52.585633521782505
+              "games": 12035,
+              "wins": 6329,
+              "losses": 5706,
+              "winRate": 52.58828417116743
             },
             {
               "id": "jin_dynasty",
@@ -5314,17 +5314,17 @@
             },
             {
               "id": "english",
-              "games": 2549,
-              "wins": 1309,
+              "games": 2550,
+              "wins": 1310,
               "losses": 1240,
-              "winRate": 51.35347194978423
+              "winRate": 51.372549019607845
             },
             {
               "id": "house_of_lancaster",
-              "games": 1547,
-              "wins": 794,
-              "losses": 753,
-              "winRate": 51.325145442792504
+              "games": 1550,
+              "wins": 796,
+              "losses": 754,
+              "winRate": 51.354838709677416
             },
             {
               "id": "tughlaq_dynasty",
@@ -5335,24 +5335,24 @@
             },
             {
               "id": "chinese",
-              "games": 1490,
+              "games": 1491,
               "wins": 761,
-              "losses": 729,
-              "winRate": 51.07382550335571
+              "losses": 730,
+              "winRate": 51.03957075788062
             },
             {
               "id": "rus",
-              "games": 1522,
+              "games": 1523,
               "wins": 767,
-              "losses": 755,
-              "winRate": 50.39421813403417
+              "losses": 756,
+              "winRate": 50.36112934996717
             },
             {
               "id": "japanese",
-              "games": 1319,
+              "games": 1321,
               "wins": 659,
-              "losses": 660,
-              "winRate": 49.96209249431387
+              "losses": 662,
+              "winRate": 49.886449659348976
             },
             {
               "id": "knights_templar",
@@ -5363,17 +5363,17 @@
             },
             {
               "id": "scots",
-              "games": 8891,
+              "games": 8892,
               "wins": 4317,
-              "losses": 4574,
-              "winRate": 48.554718254414574
+              "losses": 4575,
+              "winRate": 48.549257759784076
             },
             {
               "id": "delhi_sultanate",
-              "games": 464,
+              "games": 465,
               "wins": 223,
-              "losses": 241,
-              "winRate": 48.060344827586206
+              "losses": 242,
+              "winRate": 47.956989247311824
             },
             {
               "id": "holy_roman_empire",
@@ -5398,10 +5398,10 @@
             },
             {
               "id": "ayyubids",
-              "games": 579,
-              "wins": 262,
+              "games": 580,
+              "wins": 263,
               "losses": 317,
-              "winRate": 45.25043177892919
+              "winRate": 45.3448275862069
             },
             {
               "id": "golden_horde",
@@ -5447,10 +5447,10 @@
             },
             {
               "id": "byzantines",
-              "games": 992,
-              "wins": 402,
+              "games": 993,
+              "wins": 403,
               "losses": 590,
-              "winRate": 40.524193548387096
+              "winRate": 40.5840886203424
             }
           ]
         }
@@ -5460,10 +5460,10 @@
         "Partidas usa player_games_count: participações com a civilização, a mesma base das vitórias e do winrate da fonte.",
         "Espelhos seguem o agregado do provedor. Contagens por liga descrevem o recorte da API e não devem ser somadas para reconstruir o total."
       ],
-      "fetchedAt": "2026-12-02T06:58:03.565Z",
-      "lastAttemptAt": "2026-12-02T06:58:03.565Z",
+      "fetchedAt": "2026-12-03T11:39:28.640Z",
+      "lastAttemptAt": "2026-12-03T11:39:28.640Z",
       "fetchError": null
     }
   },
-  "lastAttemptAt": "2026-12-02T06:58:03.565Z"
+  "lastAttemptAt": "2026-12-03T11:39:28.640Z"
 }
