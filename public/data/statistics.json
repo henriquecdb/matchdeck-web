@@ -4174,8 +4174,8 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-04T18:01:48.596Z",
-      "lastAttemptAt": "2026-12-04T18:01:48.596Z",
+      "fetchedAt": "2026-12-05T18:02:17.628Z",
+      "lastAttemptAt": "2026-12-05T18:02:17.628Z",
       "fetchError": null
     },
     "aoe4": {
@@ -4193,10 +4193,10 @@
           "rows": [
             {
               "id": "vikings",
-              "games": 141576,
-              "wins": 81190,
-              "losses": 60386,
-              "winRate": 57.34729050121489
+              "games": 141580,
+              "wins": 81192,
+              "losses": 60388,
+              "winRate": 57.34708292131657
             },
             {
               "id": "jin_dynasty",
@@ -4214,10 +4214,10 @@
             },
             {
               "id": "knights_templar",
-              "games": 53873,
-              "wins": 27563,
+              "games": 53875,
+              "wins": 27565,
               "losses": 26310,
-              "winRate": 51.162920201213964
+              "winRate": 51.164733178654295
             },
             {
               "id": "macedonian_dynasty",
@@ -4256,10 +4256,10 @@
             },
             {
               "id": "mongols",
-              "games": 27653,
-              "wins": 13667,
-              "losses": 13986,
-              "winRate": 49.4232090550754
+              "games": 27656,
+              "wins": 13668,
+              "losses": 13988,
+              "winRate": 49.42146369684698
             },
             {
               "id": "japanese",
@@ -4284,10 +4284,10 @@
             },
             {
               "id": "jeanne_darc",
-              "games": 9437,
+              "games": 9438,
               "wins": 4555,
-              "losses": 4882,
-              "winRate": 48.2674578785631
+              "losses": 4883,
+              "winRate": 48.26234371688917
             },
             {
               "id": "ayyubids",
@@ -4298,10 +4298,10 @@
             },
             {
               "id": "rus",
-              "games": 27436,
-              "wins": 13123,
-              "losses": 14313,
-              "winRate": 47.831316518442925
+              "games": 27440,
+              "wins": 13125,
+              "losses": 14315,
+              "winRate": 47.83163265306123
             },
             {
               "id": "scots",
@@ -4319,10 +4319,10 @@
             },
             {
               "id": "english",
-              "games": 90005,
-              "wins": 42006,
-              "losses": 47999,
-              "winRate": 46.67074051441587
+              "games": 90008,
+              "wins": 42007,
+              "losses": 48001,
+              "winRate": 46.670295973691225
             },
             {
               "id": "sengoku_daimyo",
@@ -4340,10 +4340,10 @@
             },
             {
               "id": "malians",
-              "games": 14667,
-              "wins": 6630,
+              "games": 14668,
+              "wins": 6631,
               "losses": 8037,
-              "winRate": 45.20351810186132
+              "winRate": 45.20725388601036
             },
             {
               "id": "chinese",
@@ -5460,10 +5460,10 @@
         "Partidas usa player_games_count: participações com a civilização, a mesma base das vitórias e do winrate da fonte.",
         "Espelhos seguem o agregado do provedor. Contagens por liga descrevem o recorte da API e não devem ser somadas para reconstruir o total."
       ],
-      "fetchedAt": "2026-12-04T18:01:48.596Z",
-      "lastAttemptAt": "2026-12-04T18:01:48.596Z",
+      "fetchedAt": "2026-12-05T18:02:17.628Z",
+      "lastAttemptAt": "2026-12-05T18:02:17.628Z",
       "fetchError": null
     }
   },
-  "lastAttemptAt": "2026-12-04T18:01:48.596Z"
+  "lastAttemptAt": "2026-12-05T18:02:17.628Z"
 }
