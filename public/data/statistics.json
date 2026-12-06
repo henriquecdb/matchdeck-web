@@ -4174,8 +4174,8 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-05T18:02:17.628Z",
-      "lastAttemptAt": "2026-12-05T18:02:17.628Z",
+      "fetchedAt": "2026-12-06T17:55:19.881Z",
+      "lastAttemptAt": "2026-12-06T17:55:19.881Z",
       "fetchError": null
     },
     "aoe4": {
@@ -4256,10 +4256,10 @@
             },
             {
               "id": "mongols",
-              "games": 27656,
-              "wins": 13668,
+              "games": 27657,
+              "wins": 13669,
               "losses": 13988,
-              "winRate": 49.42146369684698
+              "winRate": 49.42329247568428
             },
             {
               "id": "japanese",
@@ -4298,10 +4298,10 @@
             },
             {
               "id": "rus",
-              "games": 27440,
+              "games": 27441,
               "wins": 13125,
-              "losses": 14315,
-              "winRate": 47.83163265306123
+              "losses": 14316,
+              "winRate": 47.82988958128348
             },
             {
               "id": "scots",
@@ -5460,10 +5460,10 @@
         "Partidas usa player_games_count: participações com a civilização, a mesma base das vitórias e do winrate da fonte.",
         "Espelhos seguem o agregado do provedor. Contagens por liga descrevem o recorte da API e não devem ser somadas para reconstruir o total."
       ],
-      "fetchedAt": "2026-12-05T18:02:17.628Z",
-      "lastAttemptAt": "2026-12-05T18:02:17.628Z",
+      "fetchedAt": "2026-12-06T17:55:19.881Z",
+      "lastAttemptAt": "2026-12-06T17:55:19.881Z",
       "fetchError": null
     }
   },
-  "lastAttemptAt": "2026-12-05T18:02:17.628Z"
+  "lastAttemptAt": "2026-12-06T17:55:19.881Z"
 }
